@@ -1,0 +1,28 @@
+[versions]
+kotlin = "2.2.10"
+room = "2.7.2"
+camera = "1.4.2"
+lifecycle = "2.9.1"
+
+[plugins]
+android = { id = "com.android.application", version = "9.1.1" }
+compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version = "2.3.9" }
+
+[libraries]
+activity = "androidx.activity:activity-compose:1.10.1"
+bom = "androidx.compose:compose-bom:2026.09.00"
+material = "androidx.compose.material3:material3:1.5.0"
+ui = { module = "androidx.compose.ui:ui" }
+compose-test = { module = "androidx.compose.ui:ui-test-junit4" }
+viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+lifecycle = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+room = { module = "androidx.room:room-runtime", version.ref = "room" }
+compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camera" }
+camera-view = { module = "androidx.camera:camera-view", version.ref = "camera" }
+camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camera" }
+exif = "androidx.exifinterface:exifinterface:1.4.1"
+junit = "junit:junit:4.13.2"
+runner = "androidx.test:runner:1.6.2"
+robolectric = "org.robolectric:robolectric:4.14.1"
